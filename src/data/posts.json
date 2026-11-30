@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "content": "Slow progress is still progress. Greetings from a very happy snail! 🐌",
+    "upvotes": 0,
+    "createdAt": "2026-11-29T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "userId": 3,
+    "content": "Why did the chicken cross the road? To find a better Wi-Fi connection! 🐔",
+    "upvotes": 0,
+    "createdAt": "2026-11-30T09:00:00Z"
+  }
+]
