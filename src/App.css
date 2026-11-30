@@ -48,6 +48,12 @@
   border-radius: 0.75rem;
 }
 
+.post-author {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #526158;
+}
+
 .post-content {
   white-space: pre-wrap;
 }

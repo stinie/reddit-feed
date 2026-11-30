@@ -1,14 +1,18 @@
 import heartIcon from "./assets/icon.svg";
 import "./App.css";
-import { getCurrentUser } from "./services/authService";
+import { useFeedStore } from "./store/useFeedStore";
 import Header from "./components/Header";
-import posts from "./data/posts.json";
 import PostFeed from "./components/PostFeed";
 
 function App() {
-  // App retrieves the current user and passes it to Header as a prop.
-  // This keeps Header independent of authentication.
-  const currentUser = getCurrentUser();
+  // Previously, App retrieved the current user directly from authService.
+  // Now, Zustand holds the current user as shared state.
+  // App passes the user to Header as a prop, keeping Header independent of authentication.
+  const currentUser = useFeedStore((state) => state.currentUser);
+  // The selector subscribes App to the posts in Zustand.
+  // App re-renders when the selected posts array changes.
+  // Read shared posts here and pass them to the display components.
+  const posts = useFeedStore((state) => state.posts);
 
   return (
     <>
