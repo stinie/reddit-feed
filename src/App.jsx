@@ -2,6 +2,7 @@ import heartIcon from "./assets/icon.svg";
 import "./App.css";
 import { useFeedStore } from "./store/useFeedStore";
 import Header from "./components/Header";
+import PostForm from "./components/PostForm";
 import PostFeed from "./components/PostFeed";
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
       <div className="app">
         <Header user={currentUser} />
         <main>
+          <PostForm />
           <PostFeed posts={posts} />
         </main>
         <footer className="app-footer">

@@ -75,6 +75,19 @@
   opacity: 1;
 }
 
+.upvote-button:not(:disabled) {
+  cursor: pointer;
+}
+
+.upvote-button:not(:disabled):hover {
+  background-color: #e7eee8;
+}
+
+.upvote-button:focus-visible {
+  outline: 2px solid #365c43;
+  outline-offset: 3px;
+}
+
 .app-footer {
   display: flex;
   align-items: center;
@@ -88,4 +101,62 @@
 .footer-heart {
   width: 18px;
   height: 18px;
+}
+
+.app main {
+  display: grid;
+  gap: 2rem;
+}
+
+.post-form-panel,
+.post-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.post-form-panel {
+  padding: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #dce4de;
+  border-radius: 0.75rem;
+}
+
+.post-form-panel h2 {
+  font-size: 1.25rem;
+}
+
+.post-form label {
+  font-weight: 600;
+}
+
+.post-form textarea {
+  width: 100%;
+  min-height: 7rem;
+  padding: 0.75rem;
+  color: inherit;
+  background-color: #ffffff;
+  border: 1px solid #526158;
+  border-radius: 0.5rem;
+  resize: vertical;
+}
+
+.post-form button {
+  justify-self: start;
+  padding: 0.5rem 1rem;
+  color: #ffffff;
+  background-color: #365c43;
+  border: 1px solid #365c43;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.post-form button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.post-form textarea:focus-visible,
+.post-form button:focus-visible {
+  outline: 2px solid #365c43;
+  outline-offset: 3px;
 }

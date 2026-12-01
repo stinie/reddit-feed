@@ -16,7 +16,7 @@ function PostItem({ post }) {
         </p>
       </header>
       <p className="post-content">{post.content}</p>
-      <UpvoteButton upvotes={post.upvotes} />
+      <UpvoteButton post={post} />
     </article>
   );
 }
